@@ -1,0 +1,20 @@
+# backend
+**/bin/
+**/obj/
+
+# frontend
+**/node_modules/
+**/.angular/
+**/dist/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

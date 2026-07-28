@@ -1,0 +1,50 @@
+@if (portfolio$ | async; as portfolio) {
+
+<div class="mx-auto px-4" style="max-width: 1200px;">
+
+    <div class="flex flex-wrap justify-content-center gap-4">
+
+        @for (projet of portfolio.projets; track projet.IdProjet) {
+
+            <p-card [style]="{ width: '20rem', overflow: 'hidden' }">
+
+                <ng-template #header>
+                    <img
+                        alt="Card"
+                        class="w-full"
+                        src="https://primefaces.org/cdn/primeng/images/card-ng.jpg" />
+                </ng-template>
+
+                <ng-template #title>
+                    {{ projet.titreProjet }}
+                </ng-template>
+
+                <ng-template #subtitle>
+                    {{ projet.resumerProjet }}
+                </ng-template>
+
+                <ng-template #footer>
+                    <div class="flex gap-1 mt-1">
+                        <p-button
+                            label="Cancel"
+                            severity="secondary"
+                            class="w-full"
+                            [outlined]="true"
+                            styleClass="w-full" />
+
+                        <p-button
+                            label="Save"
+                            class="w-full"
+                            styleClass="w-full" />
+                    </div>
+                </ng-template>
+
+            </p-card>
+
+        }
+
+    </div>
+
+</div>
+
+}
